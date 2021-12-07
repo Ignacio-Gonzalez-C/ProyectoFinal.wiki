@@ -8,6 +8,11 @@ El objetivo es poder crear cuatro funcionalidades capaces que, según cada una d
 • Gráfico de Torta:
 
 • Gráfico lineal: 
+/lineainicio : Entrega la lista de comandos e instrucciones en textos para poder proceder con el gráfico.
+X:nombre,datos : Este es el formato de input necesario para realizar la acción, ejemplo; 'x:avion,1,2,3,4', donde 1,2,3,4 son los valores de x en el par ordenado, y avion es el nombre del eje x.
+Y:nombre,datos : Este es el formato de input necesario para realizar la acción, ejemplo; 'y:personas,1,2,3,4', donde 1,2,3,4 son los valores de yx en el par ordenado, y avion es el nombre del eje x.
+/linearotulo : Comando que permite asignar un título a la gráfica y que funciona de manera tal que, el mensaje posterior a la llamada de este comando sea el rotulo que llevará el gráfico.
+/lineaplot : Comando que concluye lo anterior, tomando los input disponibles para poder realizar el gráfico y una imagen que será enviada al usuario.
 
 • Histograma: 
 
