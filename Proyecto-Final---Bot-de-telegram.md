@@ -44,8 +44,8 @@ a-) Requerimientos previos:
 
 - Telegram
 - Para poder usar este bot es necesario tener instalado Python 3.9 o superior.
-- Las librerías necesarias para su instalación son matplotlib, telebot, plotter...
-- ...
+- Las librerías necesarias para su instalación son matplotlib, telebot, plotter(incluido en este repositorio).
+- Un token de bot de telegram.
 
 b-) Inicio:
 
