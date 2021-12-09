@@ -29,7 +29,12 @@ Y:nombre,datos : Este es el formato de input necesario para realizar la acción,
 
 <img src="https://i.ibb.co/Lryg0NG/636d829a-aab4-44f2-b116-dc60cab25230.jpg" width="400" style="display: flex"/>
 
-• Histograma: 
+• Histograma: con un set de números y el numero de separaciones/bins buscados esta función crea un histograma 
+
+Se accede con: histo=(dato1,dato2,...,dato n){bins}, el tipo de paréntesis es importante
+Ejemplo en acción:
+
+<img src="https://i.ibb.co/sjhxWX6/Captura-de-pantalla-71.png" width="400" style="display: flex"/>
 
 • Funciones simples: 
 
