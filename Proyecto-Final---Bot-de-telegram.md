@@ -32,6 +32,7 @@ Y:nombre,datos : Este es el formato de input necesario para realizar la acción,
 • Histograma: con un set de números y el numero de separaciones/bins buscados esta función crea un histograma 
 
 Se accede con: histo=(dato1,dato2,...,dato n){bins}, el tipo de paréntesis es importante
+
 Ejemplo en acción:
 
 <img src="https://i.ibb.co/sjhxWX6/Captura-de-pantalla-71.png" width="400" style="display: flex"/>
