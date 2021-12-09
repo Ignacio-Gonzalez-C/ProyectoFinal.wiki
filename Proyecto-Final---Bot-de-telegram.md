@@ -10,6 +10,11 @@ Se entrega un set de datos los cuales serán ordenados por frecuencia de aparici
 
 Su sintaxis es: tortaplot(dato1 dato2 dato3 dato4 daton) cada dato separado por un espacio, sin número límite de datos.
 
+Un ejemplo seria tortaplot(Gato Perro Tortuga Perro Perro Gato) con output:
+
+<img src="https://i.ibb.co/88nSPKy/imagen-2021-12-09-184149.png" width="400" style="display: flex"/>
+
+
 • Gráfico lineal: 
 
 /lineainicio : Entrega la lista de comandos e instrucciones en textos para poder proceder con el gráfico.
