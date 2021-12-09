@@ -7,7 +7,8 @@ El objetivo es poder crear cuatro funcionalidades capaces que, según cada una d
 ## Comandos del bot
 • Gráfico de Torta:
 Se entrega un set de datos los cuales serán ordenados por frecuencia de aparición, por porcentajes en un gráfico de circular comúnmente llamado gráfico de torta.
-Su sintaxis es tortaplot(dato1 dato2 dato3 dato4 daton) cada dato separado por un espacio, sin número límite de datos.
+
+Su sintaxis es: tortaplot(dato1 dato2 dato3 dato4 daton) cada dato separado por un espacio, sin número límite de datos.
 
 • Gráfico lineal: 
 
