@@ -27,6 +27,8 @@ Y:nombre,datos : Este es el formato de input necesario para realizar la acción,
 
 /lineaplot : Comando que concluye lo anterior, tomando los input disponibles para poder realizar el gráfico y una imagen que será enviada al usuario.
 
+<img src="https://i.ibb.co/Lryg0NG/636d829a-aab4-44f2-b116-dc60cab25230.jpg" width="400" style="display: flex"/>
+
 • Histograma: 
 
 • Funciones simples: 
