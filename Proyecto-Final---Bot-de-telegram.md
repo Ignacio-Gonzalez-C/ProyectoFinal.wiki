@@ -43,7 +43,7 @@ Funcionalidad capaz de entregar un gráfico según el input que se le entregue c
 
 Ejemplo:
 
-<img src="https://ibb.co/ZNCHNHY" width="400" style="display: flex"/>
+<img src="https://i.ibb.co/4stRVn6/function.png" width="400" style="display: flex"/>
 
 ## Inicio y requerimientos
 a-) Requerimientos previos:
