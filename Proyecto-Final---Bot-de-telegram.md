@@ -39,6 +39,12 @@ Ejemplo en acción:
 
 • Funciones simples: 
 
+Funcionalidad capaz de entregar un gráfico según el input que se le entregue con el formato "y = 3*x + 1". Es capaz de soportar funciones trigonométricas tales como seno y coseno, exponente y raíz cuadrada.
+
+Ejemplo:
+
+<img src="https://ibb.co/ZNCHNHY" width="400" style="display: flex"/>
+
 ## Inicio y requerimientos
 a-) Requerimientos previos:
 
