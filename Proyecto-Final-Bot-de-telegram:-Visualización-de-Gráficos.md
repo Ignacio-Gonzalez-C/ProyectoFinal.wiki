@@ -54,8 +54,9 @@ a-) Requerimientos previos:
 
 b-) Inicio:
 
-- Para inicializar el bot es necesario correr el archivo "bot.py(ejemplo, despues se actualiza)", se puede utilizar:
-> py bot.py
+- Para inicializar el bot es necesario editar el archivo "bot.py"
+  debes cambiar tu token personal de bot de telegram. 
+- finalmente ejecuta bot.py con python 3.9 o superior.
 
 
 
