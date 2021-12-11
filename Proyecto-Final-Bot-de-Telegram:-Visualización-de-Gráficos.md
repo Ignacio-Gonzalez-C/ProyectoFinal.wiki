@@ -3,6 +3,23 @@ El enfoque principal de este proyecto está en crear un bot en Telegram capaz de
 
 El objetivo es poder generar cuatro funcionalidades capaces que, según cada una de estas puedan ser capaz de mostrar distintos gráficos con los datos dados y/o solicitados en sí.
 
+## Inicio y requerimientos
+a-) Requerimientos previos:
+
+- Telegram
+- Para poder usar este bot es necesario tener instalado Python 3.9 o superior.
+- Las librerías necesarias para su instalación son matplotlib, telebot, plotter(incluido en este repositorio).
+- Un token de bot de telegram.
+
+b-) Inicio:
+
+- Para inicializar el bot es necesario editar el archivo "bot.py"
+  debes cambiar tu token personal de bot de telegram. 
+- Recuerda que tu bot debe tener su privacidad de grupo desactivada,
+  con ello podrá interactuar con los mensajes del chat.
+  Para lo anterior, ve 'Bot Settings' -> 'Group Privacy' en BotFather.
+- Finalmente ejecuta bot.py con python 3.9 o superior.
+
 ## Comandos del bot
 • Gráfico de Torta:
 Se entrega un set de datos los cuales serán ordenados por frecuencia de aparición, por porcentajes en un gráfico de circular comúnmente llamado gráfico de torta.
@@ -44,16 +61,3 @@ Ejemplo:
 
 <img src="https://i.ibb.co/4stRVn6/function.png" width="400" style="display: flex"/>
 
-## Inicio y requerimientos
-a-) Requerimientos previos:
-
-- Telegram
-- Para poder usar este bot es necesario tener instalado Python 3.9 o superior.
-- Las librerías necesarias para su instalación son matplotlib, telebot, plotter(incluido en este repositorio).
-- Un token de bot de telegram.
-
-b-) Inicio:
-
-- Para inicializar el bot es necesario editar el archivo "bot.py"
-  debes cambiar tu token personal de bot de telegram. 
-- Finalmente ejecuta bot.py con python 3.9 o superior.
