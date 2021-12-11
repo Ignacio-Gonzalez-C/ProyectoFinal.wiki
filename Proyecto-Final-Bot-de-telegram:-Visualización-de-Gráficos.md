@@ -1,7 +1,7 @@
 ## Descripción del proyecto
 El enfoque principal de este proyecto está en crear un bot en Telegram capaz de visualizar gráficos según input dados.
 
-El objetivo es poder crear cuatro funcionalidades capaces que, según cada una de éstas puedan ser capaz de mostrar distintos gráficos con los datos dados y/o solicitados en sí.
+El objetivo es poder generar cuatro funcionalidades capaces que, según cada una de estas puedan ser capaz de mostrar distintos gráficos con los datos dados y/o solicitados en sí.
 
 ## Comandos del bot
 • Gráfico de Torta:
@@ -22,13 +22,13 @@ X:nombre,datos : Este es el formato de input necesario para realizar la acción,
 
 Y:nombre,datos : Este es el formato de input necesario para realizar la acción, ejemplo; 'y:personas,1,2,3,4', donde 1,2,3,4 son los valores de yx en el par ordenado, y avion es el nombre del eje x.
 
-/linearotulo : Comando que permite asignar un título a la gráfica y que funciona de manera tal que, el mensaje posterior a la llamada de este comando sea el rotulo que llevará el gráfico.
+/linearotulo : Comando que permite asignar un título a la gráfica y que funciona de manera tal que, el mensaje posterior a la llamada de este comando sea el rótulo que llevará el gráfico.
 
-/lineaplot : Comando que concluye lo anterior, tomando los input disponibles para poder realizar el gráfico y una imagen que será enviada al usuario.
+/lineaplot : Comando que concluye lo anterior, tomando el input disponible para poder realizar el gráfico y una imagen que será enviada al usuario.
 
 <img src="https://i.ibb.co/Lryg0NG/636d829a-aab4-44f2-b116-dc60cab25230.jpg" width="400" style="display: flex"/>
 
-• Histograma: con un set de números y el numero de separaciones/bins buscados esta función crea un histograma 
+• Histograma: con un set de números y el número de separaciones/bins buscados esta función crea un histograma 
 
 Se accede con: histo=(dato1,dato2,...,dato n){bins}, el tipo de paréntesis es importante
 
@@ -56,7 +56,7 @@ b-) Inicio:
 
 - Para inicializar el bot es necesario editar el archivo "bot.py"
   debes cambiar tu token personal de bot de telegram. 
-- finalmente ejecuta bot.py con python 3.9 o superior.
+- Finalmente ejecuta bot.py con python 3.9 o superior.
 
 
 
