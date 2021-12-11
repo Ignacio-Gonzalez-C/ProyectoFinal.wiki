@@ -11,7 +11,7 @@ a-) Requerimientos previos:
 - Las librerías necesarias para su instalación son matplotlib, telebot, plotter(incluido en este repositorio).
 - Un token de bot de telegram.
 
-b-) Inicio:
+b-) Inicio o instalación:
 
 - Para inicializar el bot es necesario editar el archivo "bot.py"
   debes cambiar tu token personal de bot de telegram. 
