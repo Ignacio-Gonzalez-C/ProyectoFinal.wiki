@@ -1,4 +1,3 @@
-# Bot Visualización de Gráficos
 ## Descripción del proyecto
 El enfoque principal de este proyecto está en crear un bot en Telegram capaz de visualizar gráficos según input dados.
 
