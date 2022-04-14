@@ -28,7 +28,7 @@ Su sintaxis es: tortaplot(dato1 dato2 dato3 dato4 daton) cada dato separado por 
 
 Un ejemplo seria tortaplot(Gato Perro Tortuga Perro Perro Gato) con output:
 
-<img src="https://i.ibb.co/Sd9cV1V/imagen-2021-12-09-195152.png" width="400" style="display: flex"/>
+<img src="https://i.ibb.co/Sd9cV1V/imagen-2021-12-09-195152.png" width="400" "/>
 
 
 • Gráfico lineal: 
